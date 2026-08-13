@@ -13,7 +13,7 @@ function ProjectCard({ project }) {
     >
       {/* Top row */}
       <div className="flex items-start justify-between mb-4">
-        <span className="text-4xl">{project.icon}</span>
+        <img src={project.icon} alt={project.title} className="w-18 rounded-lg" />
         <div className="flex items-center gap-2 opacity-0 group-hover:opacity-100 transition-opacity">
           <a
             href={project.github}

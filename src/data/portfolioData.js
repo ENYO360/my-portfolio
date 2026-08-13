@@ -1,4 +1,6 @@
 // src/data/portfolioData.js
+import Me2sellLogo from "../assets/me2sell-logo.png";
+import RecipePlannerLogo from "../assets/recipe-icon.png";
 
 export const SKILLS = [
   { name: "React.js", level: 95, cat: "Frontend" },
@@ -20,18 +22,18 @@ export const PROJECTS = [
   {
     title: "Me2Sell Web App",
     desc: "Full-featured inventory & sales management SaaS with real-time product tracking, staff management, marketplace sync via Cloud Functions, and location-based seller discovery.",
-    tags: ["React", "Firebase", "Tailwind", "Cloud Functions"],
+    tags: ["React", "Firebase", "Tailwind", "Cloud Functions", "Geolocation", "Algolia Search"],
     github: "https://github.com/ENYO360/me2sell-app",
     live: "https://me2sell.online",
-    icon: "🛒",
+    icon: Me2sellLogo,
   },
   {
     title: "Me2sell Mobile App",
     desc: "Cross-platform mobile app for Me2Sell with real-time inventory sync, and geolocation-based seller discovery.",
-    tags: ["React Native", "Firestore", "Tailwind", "Geolocation"],
+    tags: ["React Native", "Firestore", "Tailwind", "Cloud Functions", "Geolocation", "Algolia Search"],
     github: "https://github.com/ENYO360/me2sell-mobile",
-    live: "#",
-    icon: "🛒",
+    live: "https://expo.dev/accounts/enyotronics/projects/Me2sell/builds/f999a650-7814-4509-b08e-4cf57e1fe4e5",
+    icon: Me2sellLogo,
   },
   {
     title: "Recipe Planner App",
@@ -39,7 +41,7 @@ export const PROJECTS = [
     tags: ["React Native", "Firestore Rules", "Context API"],
     github: "https://github.com/ENYO360/Recipe-planner-app",
     live: "https://expo.dev/accounts/enyotronics/projects/recipe-planner/builds/749894b2-4364-4c7d-a993-94a4d99b04e3",
-    icon: "🥗",
+    icon: RecipePlannerLogo,
   },
 ];
 
